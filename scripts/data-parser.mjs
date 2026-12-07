@@ -2,7 +2,7 @@ export const SOURCE = 'https://wiki.biligame.com/blhx/舰队科技';
 const decode = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 const text = s => decode(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
 const attr = (s, key) => decode(s.match(new RegExp(`${key}="([^"]*)"`))?.[1] || '');
-const hull = s => s === '正航' ? '航母' : s;
+const hull = s => s === '正航' ? '航母' : s === '导驱' ? '驱逐' : s;
 
 export function parseWiki(html) {
   const ships = [];
@@ -17,7 +17,7 @@ export function parseWiki(html) {
     const bonusText = text(cells[9]);
     const bonusMatch = bonusText.match(/^(.+?)\s+([^\s+]+)\s*\+(\d+)$/);
     const value = Number(bonusMatch?.[3]);
-    const cellTargets = bonusMatch?.[1].split('/').map(s => hull(s.trim())).sort();
+    const cellTargets = [...new Set(bonusMatch?.[1].split('/').map(s => hull(s.trim())))].sort();
     if (!targets.length || !stat || !value || bonusMatch[2] !== stat || JSON.stringify([...targets].sort()) !== JSON.stringify(cellTargets)) throw new Error(`不能解析120级奖励：${id} ${bonusText}`);
     const image = attr(cells[1], 'src');
     const originalImage = image.replace('/thumb/', '/').replace(/\/25px-[^/]+$/, '');

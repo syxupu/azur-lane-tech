@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://wiki.biligame.com/blhx/舰队科技",
   "sourceRevision": "389348",
-  "updatedAt": "2026-10-30T07:16:24.875Z",
+  "updatedAt": "2026-12-07T13:41:50.008Z",
   "ships": [
     {
       "id": "004",
@@ -13935,6 +13935,70 @@
       ]
     },
     {
+      "id": "765",
+      "name": "莫洛托夫",
+      "aliases": [],
+      "hull": "轻巡",
+      "faction": "北方联合",
+      "rarity": "超稀有",
+      "avatar": "assets/ships/765.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/4/48/a2e5uep2g6ymis33raokfvqhwp1cg6u.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E8%8E%AB%E6%B4%9B%E6%89%98%E5%A4%AB",
+      "bonuses": [
+        {
+          "targets": [
+            "轻巡"
+          ],
+          "stat": "炮击",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "766",
+      "name": "锡诺普",
+      "aliases": [],
+      "hull": "战列",
+      "faction": "北方联合",
+      "rarity": "超稀有",
+      "avatar": "assets/ships/766.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/2/25/0dyks71k41vd0ibp430zc4dswmkhy6q.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E9%94%A1%E8%AF%BA%E6%99%AE",
+      "bonuses": [
+        {
+          "targets": [
+            "战巡",
+            "战列",
+            "航战"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "767",
+      "name": "玛丽亚皇后",
+      "aliases": [],
+      "hull": "战列",
+      "faction": "北方联合",
+      "rarity": "精锐",
+      "avatar": "assets/ships/767.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/3/33/npr2r3lbacgig5u3kfeolpskpsjgyxo.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E7%8E%9B%E4%B8%BD%E4%BA%9A%E7%9A%87%E5%90%8E",
+      "bonuses": [
+        {
+          "targets": [
+            "战巡",
+            "战列",
+            "航战"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
       "id": "Plan001",
       "name": "海王星",
       "aliases": [],
@@ -16390,6 +16454,26 @@
             "驱逐"
           ],
           "stat": "机动",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "META067",
+      "name": "凯尔圣·META",
+      "aliases": [],
+      "hull": "驱逐",
+      "faction": "META",
+      "rarity": "精锐",
+      "avatar": "assets/ships/META067.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/5/5c/m4312yruqzxx5s8e9i4cn3patufyk67.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E5%87%AF%E5%B0%94%E5%9C%A3%C2%B7META",
+      "bonuses": [
+        {
+          "targets": [
+            "驱逐"
+          ],
+          "stat": "炮击",
           "value": 1
         }
       ]
