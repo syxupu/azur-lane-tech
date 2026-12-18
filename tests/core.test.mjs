@@ -20,7 +20,7 @@ test('完整快照：ID唯一、必要字段和全部头像有效',async()=>{
   }));
 });
 test('四个快捷目标准确覆盖120级奖励（包括轻航提供的航母装填）',()=>{
-  const expected=[['航母','装填',27,29],['航母','航空',42,61],['战列','装填',16,18],['战列','炮击',66,85]];
+  const expected=[['航母','装填',27,29],['航母','航空',42,61],['战列','装填',16,18],['战列','炮击',68,88]];
   for(const [target,stat,count,total] of expected){
     const result=filterShips(ships,state(),filter({target,stat}));
     assert.equal(result.length,count);
@@ -192,6 +192,31 @@ test('新增四艘舰船（莫洛托夫、锡诺普、玛丽亚皇后、凯尔�
   oldState['070']='done';oldState['072']='unowned';
   const updated=reconcile(ships,makeBackup(oldState));
   assert.equal(updated.added,4);
+  for(const [id,status] of Object.entries(oldState)) assert.equal(updated.statuses[id],status);
+  for(const [id,name,hull,faction,rarity,targets,stat,value] of expected){
+    const ship=ships.find(s=>s.id===id);
+    assert.equal(ship.name,name);assert.equal(ship.hull,hull);assert.equal(ship.faction,faction);assert.equal(ship.rarity,rarity);
+    assert.deepEqual(ship.bonuses,[{targets,stat,value}]);
+    assert.equal(updated.statuses[id],'pending');
+    assert.ok(filterShips(ships,updated.statuses,filter({target:targets[0],stat,search:name})).some(s=>s.id===id));
+  }
+});
+test('新增七艘舰船（诺曼底、空想、乔治·莱格、卡萨尔、骑士保罗、可怖·META、克莱蒙梭·META）奖励准确且兼容旧存档',()=>{
+  const expected=[
+    ['769','诺曼底','战列','自由鸢尾','海上传奇',['战巡','战列','航战'],'炮击',1],
+    ['770','空想','驱逐','自由鸢尾','海上传奇',['驱逐'],'炮击',1],
+    ['771','乔治·莱格','轻巡','自由鸢尾','超稀有',['轻巡'],'炮击',1],
+    ['772','卡萨尔','驱逐','维希教廷','精锐',['驱逐'],'炮击',1],
+    ['773','骑士保罗','驱逐','维希教廷','精锐',['驱逐'],'炮击',1],
+    ['META068','可怖·META','驱逐','META','超稀有',['驱逐'],'炮击',1],
+    ['META069','克莱蒙梭·META','战列','META','超稀有',['战巡','战列','航战'],'炮击',2],
+  ];
+  const addedIds=new Set(expected.map(([id])=>id));
+  const oldShips=ships.filter(s=>!addedIds.has(s.id));
+  const oldState=reconcile(oldShips).statuses;
+  oldState['070']='done';oldState['072']='unowned';
+  const updated=reconcile(ships,makeBackup(oldState));
+  assert.equal(updated.added,7);
   for(const [id,status] of Object.entries(oldState)) assert.equal(updated.statuses[id],status);
   for(const [id,name,hull,faction,rarity,targets,stat,value] of expected){
     const ship=ships.find(s=>s.id===id);
