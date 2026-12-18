@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "source": "https://github.com/AzurLaneTools/AzurLaneLuaScripts",
-  "sourceRevision": "0bfaedf72a6ac8e4eea0d85aff6f43130e9d5da0",
-  "updatedAt": "2026-12-07T13:39:02.335Z",
+  "sourceRevision": "6f9c7b27992eff8e3a863e4e3e4b63eaa18fadea",
+  "updatedAt": "2026-12-18T13:45:36.908Z",
   "ships": {
     "100": {
       "groupId": 20120,
@@ -2895,6 +2895,31 @@
       "nation": 7,
       "type": 5
     },
+    "769": {
+      "groupId": 80504,
+      "nation": 8,
+      "type": 5
+    },
+    "770": {
+      "groupId": 80110,
+      "nation": 8,
+      "type": 1
+    },
+    "771": {
+      "groupId": 80205,
+      "nation": 8,
+      "type": 2
+    },
+    "772": {
+      "groupId": 90115,
+      "nation": 9,
+      "type": 1
+    },
+    "773": {
+      "groupId": 90116,
+      "nation": 9,
+      "type": 1
+    },
     "004": {
       "groupId": 10102,
       "nation": 1,
@@ -3864,6 +3889,16 @@
       "groupId": 970114,
       "nation": 97,
       "type": 1
+    },
+    "META068": {
+      "groupId": 970115,
+      "nation": 97,
+      "type": 1
+    },
+    "META069": {
+      "groupId": 970511,
+      "nation": 97,
+      "type": 5
     }
   },
   "research": [

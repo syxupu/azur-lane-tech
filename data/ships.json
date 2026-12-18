@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://wiki.biligame.com/blhx/舰队科技",
   "sourceRevision": "389348",
-  "updatedAt": "2026-12-07T13:41:50.008Z",
+  "updatedAt": "2026-12-18T13:43:20.588Z",
   "ships": [
     {
       "id": "004",
@@ -13999,6 +13999,108 @@
       ]
     },
     {
+      "id": "769",
+      "name": "诺曼底",
+      "aliases": [],
+      "hull": "战列",
+      "faction": "自由鸢尾",
+      "rarity": "海上传奇",
+      "avatar": "assets/ships/769.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/8/84/kysq007ti6xs1jbtd20exw79gnqotpg.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E8%AF%BA%E6%9B%BC%E5%BA%95",
+      "bonuses": [
+        {
+          "targets": [
+            "战巡",
+            "战列",
+            "航战"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "770",
+      "name": "空想",
+      "aliases": [],
+      "hull": "驱逐",
+      "faction": "自由鸢尾",
+      "rarity": "海上传奇",
+      "avatar": "assets/ships/770.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/5/5e/lanjcm91hqinu6gtfkbz3gwlkz4odvr.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E7%A9%BA%E6%83%B3",
+      "bonuses": [
+        {
+          "targets": [
+            "驱逐"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "771",
+      "name": "乔治·莱格",
+      "aliases": [],
+      "hull": "轻巡",
+      "faction": "自由鸢尾",
+      "rarity": "超稀有",
+      "avatar": "assets/ships/771.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/c/c6/r2vj5mqsq6imlywtic1alw8d8lkbi81.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E4%B9%94%E6%B2%BB%C2%B7%E8%8E%B1%E6%A0%BC",
+      "bonuses": [
+        {
+          "targets": [
+            "轻巡"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "772",
+      "name": "卡萨尔",
+      "aliases": [],
+      "hull": "驱逐",
+      "faction": "维希教廷",
+      "rarity": "精锐",
+      "avatar": "assets/ships/772.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/7/74/d770i3grji1wzrikphz8eivqe4iovbu.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E5%8D%A1%E8%90%A8%E5%B0%94",
+      "bonuses": [
+        {
+          "targets": [
+            "驱逐"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "773",
+      "name": "骑士保罗",
+      "aliases": [],
+      "hull": "驱逐",
+      "faction": "维希教廷",
+      "rarity": "精锐",
+      "avatar": "assets/ships/773.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/4/4f/2h9v58qx3enenwz01e6zr93oi0gdctx.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E9%AA%91%E5%A3%AB%E4%BF%9D%E7%BD%97",
+      "bonuses": [
+        {
+          "targets": [
+            "驱逐"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
       "id": "Plan001",
       "name": "海王星",
       "aliases": [],
@@ -16475,6 +16577,48 @@
           ],
           "stat": "炮击",
           "value": 1
+        }
+      ]
+    },
+    {
+      "id": "META068",
+      "name": "可怖·META",
+      "aliases": [],
+      "hull": "驱逐",
+      "faction": "META",
+      "rarity": "超稀有",
+      "avatar": "assets/ships/META068.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/6/64/87fxvlaol9rupzgaixw9w3pob3jsfqk.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E5%8F%AF%E6%80%96%C2%B7META",
+      "bonuses": [
+        {
+          "targets": [
+            "驱逐"
+          ],
+          "stat": "炮击",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "META069",
+      "name": "克莱蒙梭·META",
+      "aliases": [],
+      "hull": "战列",
+      "faction": "META",
+      "rarity": "超稀有",
+      "avatar": "assets/ships/META069.jpg",
+      "avatarSource": "https://patchwiki.biligame.com/images/blhx/d/db/8x7s4bpajmwfbed8g3fpv1obexx6jo1.jpg",
+      "url": "https://wiki.biligame.com/blhx/%E5%85%8B%E8%8E%B1%E8%92%99%E6%A2%AD%C2%B7META",
+      "bonuses": [
+        {
+          "targets": [
+            "战巡",
+            "战列",
+            "航战"
+          ],
+          "stat": "炮击",
+          "value": 2
         }
       ]
     }
